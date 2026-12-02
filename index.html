@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Vinaykumar Biradar, an aspiring software engineer and AI & Data Science student." />
+  <title>Vinaykumar Biradar | Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#eef2ff;--muted:#a8b2ca;--accent:#7c9cff;--accent2:#55e0c1;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 5%,#1b2c55 0,transparent 30%),var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent2)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:.94rem}.navlinks a:hover{color:var(--accent2)}
+    .hero{min-height:78vh;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:48px;padding:76px 0}.eyebrow{color:var(--accent2);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.08;margin:16px 0}.hero h1 span{color:var(--accent)}.hero p{max-width:620px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}.btn{padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line);display:inline-block}.primary{background:linear-gradient(120deg,var(--accent),#9b83ff);color:#081020;border:0}.secondary:hover{border-color:var(--accent2)}.profile-card{background:linear-gradient(145deg,rgba(124,156,255,.18),rgba(85,224,193,.08));border:1px solid var(--line);border-radius:24px;padding:28px;text-align:center;box-shadow:0 25px 70px #0005}.avatar{width:150px;height:150px;border-radius:50%;margin:4px auto 20px;background:linear-gradient(135deg,#7c9cff,#55e0c1);display:grid;place-items:center;color:#091326;font-size:3rem;font-weight:900}.profile-card h2{font-size:1.35rem}.profile-card p{color:var(--muted);font-size:.95rem;margin-top:6px}.status{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:7px 12px;border-radius:30px;background:#55e0c11a;color:var(--accent2);font-size:.82rem}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent2)}
+    section{padding:72px 0}.section-title{font-size:2rem;margin-bottom:10px}.section-sub{color:var(--muted);margin-bottom:30px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.info h3{margin-bottom:8px;color:var(--accent2)}.info p{color:var(--muted)}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s}.skill:hover,.project:hover{transform:translateY(-4px);border-color:#7c9cff88}.skill strong{display:block;font-size:1.1rem;margin-bottom:5px}.skill span{color:var(--muted);font-size:.9rem}.project{background:linear-gradient(135deg,var(--panel),#172440);border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}.project-tag{display:inline-block;color:var(--accent2);font-size:.78rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}.project p{color:var(--muted);margin-top:8px}.contact-card{background:linear-gradient(120deg,#172747,#142b35);border:1px solid var(--line);padding:32px;border-radius:20px}.contact-card p{color:var(--muted);margin:8px 0 18px}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem;text-align:center}
+    @media(max-width:760px){.navlinks{gap:13px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:58px 0;gap:32px}.profile-card{max-width:380px}.about-grid,.skills{grid-template-columns:1fr}.section-title{font-size:1.7rem}}@media(max-width:430px){nav{height:auto;padding:16px 0;align-items:flex-start;gap:12px;flex-direction:column}.navlinks{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><nav>
+    <a class="brand" href="#home">VB<span>.</span></a>
+    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  </nav></div></header>
+  <main>
+    <div class="wrap"><section class="hero" id="home">
+      <div>
+        <div class="eyebrow">Aspiring Software Engineer</div>
+        <h1>Hi, I'm <span>Vinaykumar<br>Biradar.</span></h1>
+        <p>I'm a second-year degree student in Artificial Intelligence &amp; Data Science, building my programming foundation and exploring how technology can solve real-world problems.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar">VB</div>
+        <h2>Vinaykumar Biradar</h2>
+        <p>AI &amp; Data Science Student</p>
+        <div class="status"><span class="dot"></span> Learning · Building · Growing</div>
+      </aside>
+    </section></div>
+    <section id="about"><div class="wrap">
+      <h2 class="section-title">About Me</h2><p class="section-sub">A little introduction.</p>
+      <div class="about-grid">
+        <article class="info"><h3>Who I am</h3><p>I'm Vinaykumar Biradar, an aspiring software engineer currently studying in the second year of a degree program in the AI &amp; Data Science branch.</p></article>
+        <article class="info"><h3>What I'm working toward</h3><p>I'm strengthening my programming skills, learning by building projects, and working toward a career in software engineering and AI.</p></article>
+      </div>
+    </div></section>
+    <section id="skills"><div class="wrap">
+      <h2 class="section-title">Technical Skills</h2><p class="section-sub">Programming languages I'm learning and practicing.</p>
+      <div class="skills">
+        <div class="skill"><strong>Python</strong><span>Programming fundamentals</span></div>
+        <div class="skill"><strong>C</strong><span>Core programming concepts</span></div>
+        <div class="skill"><strong>Java</strong><span>Object-oriented programming</span></div>
+      </div>
+    </div></section>
+    <section id="projects"><div class="wrap">
+      <h2 class="section-title">Projects</h2><p class="section-sub">Academic and hands-on work.</p>
+      <article class="project"><span class="project-tag">Academic project</span><h3>IDT Projects</h3><p>Academic project work completed as part of my Innovation and Design Thinking (IDT) activities. This section can be updated with each project's title, problem statement, approach, and outcome.</p></article>
+    </div></section>
+    <section id="contact"><div class="wrap">
+      <div class="contact-card"><h2 class="section-title">Let's Connect</h2><p>I'm always interested in learning, collaborating, and connecting with people in technology. Add your preferred email or professional profile links here.</p><a class="btn primary" href="mailto:your.email@example.com">Email me</a></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Vinaykumar Biradar. Built with HTML &amp; CSS.</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
